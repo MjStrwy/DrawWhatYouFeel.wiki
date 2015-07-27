@@ -2,3 +2,17 @@ Welcome to the DrawWhatYouFeel wiki!
 
 
 To use the program, upload the whole "DrawWhatYouFeel" folder to your webserver, then enter your Parse.com API keys in the "Parse.initialize("");" command on index.html and rateDrawings.html
+
+<h3><b>How it works</b></h3>
+
+Version 1
+Draw picture, then rate previous X pictures.
+
+Version 2
+Changes between drawing pictures and rating older (previous X) pictures every 3 page visits.
+
+<h4><b>Extracting Images</b></h4>
+
+Parse.com
+
+Demo Video here
