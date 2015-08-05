@@ -3,7 +3,7 @@
 
 <h3>Installation</h3>
 
-To use the program, upload the whole "DrawWhatYouFeel" folder to your webserver, then enter your Parse.com API keys in the "Parse.initialize("");" command on index.html and rateDrawings.html
+To use the program, upload the whole "DrawWhatYouFeel" folder to your webserver, then enter your <a href="https://www.parse.com/account/keys">Parse.com API keys</a> in the "Parse.initialize("");" command on index.html and rateDrawings.html
 
 <h3><b>How it works</b></h3>
 
